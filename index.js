@@ -5,3 +5,4 @@ function printName(){
 }
 
 console.log("new feature added");
+console.log("added a feature to branch: feature-1");
